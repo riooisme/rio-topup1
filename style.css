@@ -1,0 +1,89 @@
+
+/* Pro design styles for Rio F1 TopUp Store */
+:root{
+  --bg:#0d0d0f;
+  --card:#151515;
+  --muted:#bdbdbd;
+  --accent:#FF8700;
+  --glass:rgba(255,255,255,0.04);
+  --max:1200px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{font-family: 'Poppins', sans-serif;background:var(--bg);color:#fff;line-height:1.5;overflow-y:scroll}
+.container{max-width:var(--max);margin:0 auto;padding:0 20px}
+.navbar{position:sticky;top:0;backdrop-filter:blur(6px);background:linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.25));border-bottom:1px solid rgba(255,255,255,0.03);z-index:50}
+.navbar .container{display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.logo-img{height:48px;width:48px;border-radius:8px;object-fit:cover;box-shadow:0 6px 20px rgba(255,135,0,0.08)}
+.brand span{font-weight:600;color:var(--accent);font-family:'Orbitron',sans-serif;letter-spacing:0.6px}
+.navlinks a{margin-left:18px;color:#ddd;text-decoration:none;padding:8px 10px;border-radius:8px;transition:all .18s}
+.navlinks a:hover{background:rgba(255,135,0,0.06);color:var(--accent)}
+
+/* HERO */
+.hero{background-image:url('assets/f1-bg.jpg');background-size:cover;background-position:center;padding:60px 0;position:relative}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg, rgba(0,0,0,0.6), rgba(0,0,0,0.2));pointer-events:none}
+.hero-inner{display:flex;align-items:center;gap:40px;padding:20px 0}
+.hero-left{flex:1}
+.orbit{font-family:'Orbitron',sans-serif;font-size:42px;margin:0 0 12px;color:var(--accent);text-shadow:0 6px 30px rgba(255,135,0,0.06)}
+.lead{color:var(--muted);margin-bottom:18px}
+.hero-cta .btn{margin-right:10px}
+.features{display:flex;gap:12px;list-style:none;margin-top:18px;padding:0;color:var(--muted)}
+
+/* Cards */
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:14px;box-shadow:0 8px 30px rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.03)}
+.featured .card-body{display:flex;align-items:center;gap:12px}
+.card img{width:72px;height:72px;border-radius:10px;object-fit:cover}
+
+/* Grid games */
+.games{padding:36px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:14px}
+.game-card{background:var(--card);padding:18px;border-radius:12px;text-align:center;transition:transform .25s, box-shadow .25s;border:1px solid rgba(255,135,0,0.05)}
+.game-card:hover{transform:translateY(-8px);box-shadow:0 20px 50px rgba(255,135,0,0.06)}
+
+/* Forms & panels */
+.topup-grid{display:grid;grid-template-columns:1fr 360px;gap:22px;padding:36px 0}
+.panel{background:var(--card);padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.form label{display:block;font-size:0.9rem;color:var(--muted);margin-bottom:8px}
+.form input,.form select{width:100%;padding:10px;border-radius:8px;border:none;background:rgba(255,255,255,0.03);color:#fff;margin-bottom:12px}
+.two{display:flex;gap:12px}
+.two label{flex:1}
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;cursor:pointer;border:none}
+.btn.primary{background:linear-gradient(90deg,var(--accent),#ff9c33);color:#0b0b0b;box-shadow:0 8px 30px rgba(255,135,0,0.12)}
+.btn.outline{background:transparent;border:1px solid rgba(255,135,0,0.12);color:#fff}
+
+/* Auth card */
+.auth-card{max-width:420px;margin:40px auto;padding:18px;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,0.6);background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01))}
+.center{text-align:center}
+
+/* Howto */
+.howto{padding:36px 0}
+.steps{display:flex;gap:18px;list-style:none;padding:0;color:var(--muted)}
+
+/* Pay page */
+.pay-panel{display:flex;gap:20px;padding:36px 0}
+.methods .method{margin-bottom:12px}
+.qris-box{height:180px;background:linear-gradient(180deg,#0b0b0b,#101010);display:flex;align-items:center;justify-content:center;border-radius:8px;border:1px dashed rgba(255,135,0,0.08);color:var(--muted)}
+
+/* misc */
+.muted{color:var(--muted)}
+.small-btn{display:inline-block;padding:6px 10px;border-radius:8px;background:rgba(255,135,0,0.08);color:var(--accent);text-decoration:none}
+.result-box{display:none;background:#081010;padding:12px;border-left:4px solid var(--accent);border-radius:8px;margin-top:12px;color:#d1ffd6}
+
+/* Footer */
+.site-footer{border-top:1px solid rgba(255,255,255,0.02);padding:18px 0;margin-top:20px;text-align:center;color:var(--muted)}
+.site-footer small{display:block;margin-top:6px;color:#666}
+
+/* Responsive */
+@media(max-width:900px){
+  .hero-inner{flex-direction:column}
+  .topup-grid{grid-template-columns:1fr}
+  .brand span{display:none}
+  .navlinks{display:none}
+  .games .grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:520px){
+  .games .grid{grid-template-columns:repeat(1,1fr)}
+  .logo-img{height:40px}
+  .orbit{font-size:28px}
+}

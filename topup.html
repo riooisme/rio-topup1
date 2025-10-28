@@ -1,0 +1,80 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Top Up — Rio F1 TopUp</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="container">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="Rio" class="logo-img"><span>Rio F1 TopUp</span></a>
+    <nav class="navlinks">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="topup.html">Top Up</a>
+      <a href="bayar.html">Bayar</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="topup-grid">
+    <div class="panel">
+      <h2 class="orbit">Formulir Top Up</h2>
+      <form id="formTopup" class="form modern">
+        <label>Game
+          <input type="text" id="game" name="game" placeholder="Pilih game" readonly required>
+        </label>
+        <div class="two">
+          <label>ID Pengguna
+            <input id="userId" type="text" placeholder="Contoh: 12345678" required>
+          </label>
+          <label>Server
+            <input id="server" type="text" placeholder="Server (opsional)">
+          </label>
+        </div>
+        <label>Nominal
+          <select id="nominal" required>
+            <option value="">Pilih nominal</option>
+            <option value="10 Diamonds">10 Diamonds</option>
+            <option value="50 Diamonds">50 Diamonds</option>
+            <option value="100 Diamonds">100 Diamonds</option>
+            <option value="500 Diamonds">500 Diamonds</option>
+          </select>
+        </label>
+        <label>Metode Pembayaran
+          <select id="payment" required>
+            <option value="">Pilih metode</option>
+            <option value="QRIS">QRIS</option>
+            <option value="Dana">Dana</option>
+            <option value="OVO">OVO</option>
+            <option value="GoPay">GoPay</option>
+            <option value="Bank Transfer">Bank Transfer</option>
+          </select>
+        </label>
+        <button class="btn primary" type="submit">Lanjut ke Bayar</button>
+      </form>
+    </div>
+    <aside class="panel info">
+      <h3>Ringkasan Pesanan</h3>
+      <div id="miniSummary" class="mini-summary">Belum ada pesanan. Pilih game untuk mulai.</div>
+      <h4>Keunggulan</h4>
+      <ul class="muted">
+        <li>Proses otomatis</li>
+        <li>Support 24/7</li>
+      </ul>
+    </aside>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2025 Rio F1 TopUp Store — McLaren Edition</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

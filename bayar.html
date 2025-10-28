@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Bayar — Rio F1 TopUp</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="container">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="Rio" class="logo-img"><span>Rio F1 TopUp</span></a>
+    <nav class="navlinks">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="topup.html">Top Up</a>
+      <a href="bayar.html">Bayar</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="pay-panel">
+    <div class="panel summary">
+      <h2 class="orbit">Ringkasan Pesanan</h2>
+      <div id="summary" class="summary-box"></div>
+    </div>
+    <div class="panel methods">
+      <h3>Pilih Metode Pembayaran</h3>
+      <div class="method-list">
+        <div class="method card">
+          <h4>QRIS</h4>
+          <div class="qris-box">[QR CODE]</div>
+          <button class="btn primary" onclick="confirmPayment('QRIS')">Konfirmasi</button>
+        </div>
+        <div class="method card">
+          <h4>Dana</h4>
+          <p>0812-XXXX-XXXX</p>
+          <button class="btn primary" onclick="confirmPayment('Dana')">Konfirmasi</button>
+        </div>
+        <div class="method card">
+          <h4>OVO / GoPay / Bank</h4>
+          <p>OVO: 0812-YYYY-YYYY<br>Bank: BCA 123-456-789 a/n Rio</p>
+          <button class="btn primary" onclick="confirmPayment('Manual')">Konfirmasi</button>
+        </div>
+      </div>
+      <div id="payResult" class="result-box"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2025 Rio F1 TopUp Store — McLaren Edition</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
